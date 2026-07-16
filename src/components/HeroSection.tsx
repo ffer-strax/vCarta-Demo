@@ -29,12 +29,14 @@ export default function HeroSection({ data }: HeroSectionProps) {
         </h1>
 
         {/* Tagline */}
-        <p className="text-gold-200/90 text-sm md:text-base font-light max-w-2xl uppercase tracking-widest mb-8 px-4 leading-relaxed">
-          {data.tagline}
-        </p>
+        {data.tagline && (
+          <p className="text-gold-200/90 text-sm md:text-base font-light max-w-2xl uppercase tracking-widest mb-8 px-4 leading-relaxed">
+            {data.tagline}
+          </p>
+        )}
 
         {/* Quick Info Grid */}
-        <div className="w-full max-w-3xl bg-black/60 backdrop-blur-md border border-white/10 rounded-2xl p-6 mb-8 grid grid-cols-1 sm:grid-cols-2 gap-6 text-center">
+        <div className="w-full max-w-2xl mb-12 flex flex-col sm:flex-row justify-center items-center gap-8 sm:gap-16 text-center">
           <div className="flex flex-col items-center text-gray-300">
             <div className="p-2 bg-gold-950/50 border border-gold-800/30 rounded-lg text-gold-400 mb-2">
               <MapPin className="w-4 h-4" />

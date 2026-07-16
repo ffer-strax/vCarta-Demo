@@ -1,13 +1,13 @@
 import { BusinessData } from "@/types/menu";
 
 export const businessData: BusinessData = {
-  name: "Maison & Café Gold",
-  tagline: "Alta repostería y café de especialidad en una atmósfera dorada",
-  shortAddress: "Polanco, CDMX",
-  fullAddress: "Av. Campos Elíseos 120, Polanco, Miguel Hidalgo, 11560 Ciudad de México, CDMX",
+  name: "Restaurante Lupita",
+  tagline: "",
+  shortAddress: "Coapa, CDMX",
+  fullAddress: "Coapa, Tlalpan, Ciudad de México, CDMX",
   phone: "+525512345678",
   phoneFormatted: "+52 55 1234 5678",
-  googleMapsEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3762.6288307221085!2d-99.19142838459419!3d19.429990886887556!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d201f7055743b1%3A0x6b7bd16972ef7876!2sCampos%20El%C3%ADseos%20120%2C%20Polanco%2C%20Miguel%20Hidalgo%2C%2011560%20Ciudad%20de%20M%C3%A9xico%2C%20CDMX!5e0!3m2!1ses-419!2smx!4v1700000000000!5m2!1ses-419!2smx",
+  googleMapsEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3765.4190472489115!2d-99.13524672464197!3d19.30761504467389!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85ce01a0529c2987%3A0xaec12574c8651c!2sCoapa%2C%20Ciudad%20de%20M%C3%A9xico%2C%20CDMX!5e0!3m2!1ses!2smx!4v1700000000000!5m2!1ses!2smx",
   hoursSummary: "Lun a Dom: 8:00 AM - 10:00 PM",
   detailedHours: [
     { days: "Lunes a Viernes", hours: "8:00 AM - 10:00 PM" },
@@ -15,12 +15,12 @@ export const businessData: BusinessData = {
     { days: "Domingo", hours: "9:00 AM - 9:00 PM" }
   ],
   socials: {
-    instagram: "https://instagram.com/maisoncafegold",
-    tiktok: "https://tiktok.com/@maisoncafegold",
+    instagram: "https://instagram.com/restaurantelupita",
+    tiktok: "https://tiktok.com/@restaurantelupita",
     whatsapp: "https://wa.me/525512345678?text=Hola,%20quisiera%20hacer%20una%20consulta."
   },
   heroImage: "https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=1200",
-  aboutText: "Café de especialidad y repostería artesanal en Polanco.",
+  aboutText: "Café de especialidad y repostería artesanal en Coapa.",
   gallery: [
     {
       id: "g1",
@@ -89,7 +89,7 @@ export const businessData: BusinessData = {
         },
         {
           id: "d3",
-          name: "Huevos Benedictinos Maison",
+          name: "Huevos Benedictinos Lupita",
           description: "Dos huevos poché montados sobre muffins ingleses hechos en casa, lomo canadiense premium, cubiertos con salsa holandesa tersa al limón.",
           price: 225
         }
